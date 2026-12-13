@@ -5,7 +5,7 @@
 ![Kubernetes](https://img.shields.io/badge/Orchestration-Kubernetes-326CE5)
 ![Nginx](https://img.shields.io/badge/Web_Server-Nginx-green)
 
-## 1. Project Overview
+## 1. Project Overviews
 
 **Project:** HTML Website Deployment on Amazon EKS using Amazon ECR
 
